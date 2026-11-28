@@ -1,0 +1,11 @@
+تعلمت بعض الاوامر الاساسية مثل 
+- git init 
+- git status
+- git add
+- git commit -m
+- git log 
+وغيرها اللي نحتاجها لرفع المشروع في GitHub  
+والفرق بين الملف والمجلد
+وبين git & GitHub 
+
+طورت Profile README 
